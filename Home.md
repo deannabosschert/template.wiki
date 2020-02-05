@@ -6,13 +6,13 @@ Mijn concept voor dit project beschreven en uitgewerkt.
 
 ## Procesverslag
 Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
-* [Procesverslag](https://github.com/deannabosschert/template/wiki/logboek)
+* [Procesverslag](https://github.com/deannabosschert/template/wiki/Logboek)
 
 ## Documentatie
 * [Tech](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack]?
-* [Aantekeningen college's](https://github.com/deannabosschert/template/wiki/aantekeningen)
-* [Breakdown of app](https://github.com/deannabosschert/template/wiki/breakdown-of-app): waar deze app uit bestaat qua techstack
+* [Aantekeningen colleges](https://github.com/deannabosschert/template/wiki/Aantekeningen-colleges)
+* [Techstack](https://github.com/deannabosschert/template/wiki/techstack): waar deze app uit bestaat qua techstack
 
 ## Evaluatie
 Hoe is dit project verlopen en voldoet dit aan een voldoende volgens de rubric?
-* [Rubric](https://github.com/deannabosschert/template/wiki/rubric)
+* [Rubric](https://github.com/deannabosschert/template/wiki/Rubric)
