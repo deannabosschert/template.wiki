@@ -10,7 +10,7 @@ Hierin beschrijf ik wat ik gedaan en geleerd heb en wat ik hiervan vond.
 
 ## Documentatie
 * [Tech](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack?
-* [Aantekeningen college's](https://github.com/deannabosschert/template/wiki/aantekeningen
+* [Aantekeningen college's](https://github.com/deannabosschert/template/wiki/aantekeningen)
 * [Breakdown of app](https://github.com/deannabosschert/template/wiki/breakdown-of-app): waar deze app uit bestaat qua techstack
 
 ## Evaluatie
