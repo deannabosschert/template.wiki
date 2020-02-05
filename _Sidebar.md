@@ -7,9 +7,9 @@
 * [Procesverslag](https://github.com/deannabosschert/template/wiki/Logboek)
 
 ## Documentatie
-* [Tech](https://github.com/deannabosschert/template/wiki/tech): wat is [iets uit de techstack]?
+* [Tech](https://github.com/deannabosschert/template/wiki/tech)
 * [Aantekeningen colleges](https://github.com/deannabosschert/template/wiki/Aantekeningen-colleges)
-* [Techstack](https://github.com/deannabosschert/template/wiki/techstack): waar deze app uit bestaat qua techstack
+* [Techstack](https://github.com/deannabosschert/template/wiki/techstack)
 
 ## Evaluatie
 * [Rubric](https://github.com/deannabosschert/template/wiki/Rubric)
